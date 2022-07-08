@@ -1,4 +1,9 @@
 {
   "extends": "@crashmax/tsconfig",
-  "include": ["src/**/*"]
+  "compilerOptions": {
+    "moduleResolution": "node"
+  },
+  "include": [
+    "src/**/*"
+  ]
 }
